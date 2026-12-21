@@ -1,0 +1,7 @@
+Make.Fun autopilot: check for new free bounties and work them. For this
+bounty (Hourly SOL/USDC Paper Trading Challenge, Dec 21): assess the kit,
+write spec/plan/tasks with a concrete winning edge, build a deterministic
+paper-trading entry under entry/ with README badges, MIT license and this
+prompt file, verify it locally against the kit's dev data, and report the
+interface, edge, local scores and commit. Do not submit yet. Paper money
+only, never real money or keys.
